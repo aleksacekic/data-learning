@@ -1,0 +1,138 @@
+order_id,customer_id,order_date,status,product_name,category,quantity,unit_price
+1,9,2026-01-05 16:06,delivered,Gejmerski miš,Elektronika,3,3290.00
+1,9,2026-01-05 16:06,delivered,Fudbalska lopta,Sport,2,3490.00
+2,9,2026-01-20 03:25,delivered,Gejmerski miš,Elektronika,1,3290.00
+3,11,2026-01-20 18:42,delivered,Gejmerski miš,Elektronika,1,3290.00
+3,11,2026-01-20 18:42,delivered,Kopačke Nike,Sport,1,12990.00
+4,11,2026-01-22 01:47,delivered,Bežične slušalice,Elektronika,1,7490.00
+5,1,2026-01-23 20:52,delivered,Dres Crvena zvezda,Sport,2,8490.00
+6,6,2026-02-01 02:46,delivered,Laptop Lenovo IdeaPad 5,Elektronika,1,89990.00
+6,6,2026-02-01 02:46,delivered,Gejmerski miš,Elektronika,1,3290.00
+6,6,2026-02-01 02:46,delivered,Python za analizu podataka,Knjige,2,3890.00
+7,4,2026-02-05 11:05,delivered,Gejmerski miš,Elektronika,2,3290.00
+7,4,2026-02-05 11:05,delivered,Mehanička tastatura,Elektronika,2,8990.00
+7,4,2026-02-05 11:05,delivered,Štitnici za noge,Sport,1,1290.00
+8,9,2026-02-06 00:57,delivered,Bežične slušalice,Elektronika,2,7490.00
+8,9,2026-02-06 00:57,delivered,Štitnici za noge,Sport,1,1290.00
+9,11,2026-02-27 16:38,delivered,"Monitor Dell 27""",Elektronika,1,32990.00
+9,11,2026-02-27 16:38,delivered,Bežične slušalice,Elektronika,1,7490.00
+10,9,2026-03-10 13:37,delivered,Bežične slušalice,Elektronika,1,7490.00
+10,9,2026-03-10 13:37,delivered,Mehanička tastatura,Elektronika,1,8990.00
+10,9,2026-03-10 13:37,delivered,Štitnici za noge,Sport,3,1290.00
+11,9,2026-03-16 11:48,delivered,Gejmerski miš,Elektronika,1,3290.00
+12,5,2026-03-16 19:44,delivered,"Monitor Dell 27""",Elektronika,1,32990.00
+12,5,2026-03-16 19:44,delivered,Gejmerski miš,Elektronika,1,3290.00
+12,5,2026-03-16 19:44,delivered,Na Drini ćuprija,Knjige,1,990.00
+13,6,2026-03-23 07:31,delivered,Dres Crvena zvezda,Sport,3,8490.00
+14,4,2026-03-24 08:58,delivered,Mehanička tastatura,Elektronika,2,8990.00
+14,4,2026-03-24 08:58,delivered,Fudbalska lopta,Sport,1,3490.00
+14,4,2026-03-24 08:58,delivered,Štitnici za noge,Sport,1,1290.00
+15,1,2026-03-25 11:42,delivered,Fudbalska lopta,Sport,2,3490.00
+15,1,2026-03-25 11:42,delivered,Dres Crvena zvezda,Sport,1,8490.00
+16,1,2026-03-31 18:45,delivered,Kopačke Nike,Sport,1,12990.00
+16,1,2026-03-31 18:45,delivered,Aparat za kafu,Kuća,1,14990.00
+17,14,2026-03-31 22:35,delivered,"Monitor Dell 27""",Elektronika,1,32990.00
+17,14,2026-03-31 22:35,delivered,Štitnici za noge,Sport,1,1290.00
+17,14,2026-03-31 22:35,delivered,Python za analizu podataka,Knjige,1,3890.00
+18,6,2026-04-01 00:00,delivered,SQL za početnike,Knjige,1,2190.00
+18,6,2026-04-01 00:00,delivered,Na Drini ćuprija,Knjige,1,990.00
+19,4,2026-04-17 18:52,delivered,Laptop Lenovo IdeaPad 5,Elektronika,1,89990.00
+19,4,2026-04-17 18:52,delivered,Na Drini ćuprija,Knjige,1,990.00
+20,4,2026-04-20 05:10,delivered,Aparat za kafu,Kuća,1,14990.00
+21,4,2026-04-21 19:39,delivered,"Monitor Dell 27""",Elektronika,1,32990.00
+22,10,2026-04-27 06:42,delivered,Dres Crvena zvezda,Sport,1,8490.00
+22,10,2026-04-27 06:42,delivered,Aparat za kafu,Kuća,1,14990.00
+23,1,2026-04-27 15:45,delivered,Fudbalska lopta,Sport,1,3490.00
+24,2,2026-04-30 08:17,cancelled,Gejmerski miš,Elektronika,1,3290.00
+24,2,2026-04-30 08:17,cancelled,Štitnici za noge,Sport,2,1290.00
+24,2,2026-04-30 08:17,cancelled,SQL za početnike,Knjige,1,2190.00
+25,8,2026-05-06 07:11,delivered,SQL za početnike,Knjige,1,2190.00
+25,8,2026-05-06 07:11,delivered,Na Drini ćuprija,Knjige,1,990.00
+26,14,2026-05-12 18:30,delivered,Fudbalska lopta,Sport,1,3490.00
+26,14,2026-05-12 18:30,delivered,Na Drini ćuprija,Knjige,2,990.00
+27,13,2026-05-19 02:53,delivered,Gejmerski miš,Elektronika,1,3290.00
+28,14,2026-05-22 19:24,delivered,Mehanička tastatura,Elektronika,2,8990.00
+28,14,2026-05-22 19:24,delivered,Kopačke Nike,Sport,1,12990.00
+28,14,2026-05-22 19:24,delivered,Python za analizu podataka,Knjige,2,3890.00
+29,13,2026-05-26 16:02,cancelled,"Monitor Dell 27""",Elektronika,1,32990.00
+29,13,2026-05-26 16:02,cancelled,Gejmerski miš,Elektronika,1,3290.00
+30,5,2026-05-28 07:32,delivered,Bežične slušalice,Elektronika,2,7490.00
+30,5,2026-05-28 07:32,delivered,SQL za početnike,Knjige,2,2190.00
+31,7,2026-06-02 03:43,delivered,SQL za početnike,Knjige,1,2190.00
+32,13,2026-06-05 16:02,delivered,Python za analizu podataka,Knjige,1,3890.00
+33,8,2026-06-06 20:54,delivered,Fudbalska lopta,Sport,2,3490.00
+33,8,2026-06-06 20:54,delivered,Python za analizu podataka,Knjige,2,3890.00
+34,10,2026-06-20 13:01,delivered,Bežične slušalice,Elektronika,1,7490.00
+35,12,2026-06-24 19:29,delivered,Laptop Lenovo IdeaPad 5,Elektronika,1,89990.00
+35,12,2026-06-24 19:29,delivered,Fudbalska lopta,Sport,3,3490.00
+36,13,2026-07-06 13:16,delivered,"Monitor Dell 27""",Elektronika,1,32990.00
+36,13,2026-07-06 13:16,delivered,Fudbalska lopta,Sport,1,3490.00
+37,9,2026-07-21 18:56,delivered,Dres Crvena zvezda,Sport,1,8490.00
+38,6,2026-07-22 22:35,delivered,Bežične slušalice,Elektronika,1,7490.00
+38,6,2026-07-22 22:35,delivered,Na Drini ćuprija,Knjige,2,990.00
+39,9,2026-07-25 19:58,delivered,"Monitor Dell 27""",Elektronika,1,32990.00
+39,9,2026-07-25 19:58,delivered,Mehanička tastatura,Elektronika,1,8990.00
+40,9,2026-08-15 00:00,delivered,Python za analizu podataka,Knjige,2,3890.00
+40,9,2026-08-15 00:00,delivered,Aparat za kafu,Kuća,3,14990.00
+41,11,2026-08-19 07:02,delivered,Bežične slušalice,Elektronika,1,7490.00
+42,3,2026-08-19 07:10,delivered,Mehanička tastatura,Elektronika,2,8990.00
+42,3,2026-08-19 07:10,delivered,SQL za početnike,Knjige,1,2190.00
+43,6,2026-08-22 19:04,delivered,Bežične slušalice,Elektronika,3,7490.00
+43,6,2026-08-22 19:04,delivered,Mehanička tastatura,Elektronika,2,8990.00
+43,6,2026-08-22 19:04,delivered,Fudbalska lopta,Sport,2,3490.00
+44,8,2026-08-30 10:32,delivered,Fudbalska lopta,Sport,2,3490.00
+44,8,2026-08-30 10:32,delivered,Na Drini ćuprija,Knjige,2,990.00
+45,12,2026-09-01 10:07,cancelled,Laptop Lenovo IdeaPad 5,Elektronika,1,89990.00
+45,12,2026-09-01 10:07,cancelled,Dres Crvena zvezda,Sport,1,8490.00
+45,12,2026-09-01 10:07,cancelled,Štitnici za noge,Sport,1,1290.00
+46,4,2026-09-10 02:16,delivered,Bežične slušalice,Elektronika,2,7490.00
+47,6,2026-09-14 09:32,delivered,SQL za početnike,Knjige,1,2190.00
+47,6,2026-09-14 09:32,delivered,Python za analizu podataka,Knjige,1,3890.00
+48,13,2026-09-21 20:30,delivered,Gejmerski miš,Elektronika,1,3290.00
+48,13,2026-09-21 20:30,delivered,Dres Crvena zvezda,Sport,1,8490.00
+49,3,2026-09-23 02:22,delivered,Python za analizu podataka,Knjige,1,3890.00
+50,11,2026-09-23 06:41,cancelled,Mehanička tastatura,Elektronika,1,8990.00
+51,1,2026-09-30 20:08,delivered,Kopačke Nike,Sport,1,12990.00
+51,1,2026-09-30 20:08,delivered,Dres Crvena zvezda,Sport,1,8490.00
+52,9,2026-10-02 12:43,delivered,Bežične slušalice,Elektronika,3,7490.00
+52,9,2026-10-02 12:43,delivered,Fudbalska lopta,Sport,2,3490.00
+52,9,2026-10-02 12:43,delivered,Na Drini ćuprija,Knjige,2,990.00
+53,6,2026-10-05 11:27,delivered,Štitnici za noge,Sport,1,1290.00
+54,3,2026-10-09 07:56,delivered,Mehanička tastatura,Elektronika,2,8990.00
+54,3,2026-10-09 07:56,delivered,Dres Crvena zvezda,Sport,2,8490.00
+55,12,2026-10-15 09:52,cancelled,Gejmerski miš,Elektronika,1,3290.00
+55,12,2026-10-15 09:52,cancelled,Mehanička tastatura,Elektronika,2,8990.00
+56,16,2026-10-22 19:21,delivered,Fudbalska lopta,Sport,1,3490.00
+56,16,2026-10-22 19:21,delivered,Dres Crvena zvezda,Sport,1,8490.00
+56,16,2026-10-22 19:21,delivered,SQL za početnike,Knjige,1,2190.00
+56,16,2026-10-22 19:21,delivered,Python za analizu podataka,Knjige,2,3890.00
+57,6,2026-10-23 15:01,delivered,Bežične slušalice,Elektronika,1,7490.00
+57,6,2026-10-23 15:01,delivered,Mehanička tastatura,Elektronika,2,8990.00
+58,6,2026-10-24 10:42,delivered,Dres Crvena zvezda,Sport,1,8490.00
+59,12,2026-10-26 09:18,delivered,Bežične slušalice,Elektronika,2,7490.00
+60,4,2026-11-01 05:36,delivered,Dres Crvena zvezda,Sport,2,8490.00
+61,2,2026-11-01 15:19,delivered,Mehanička tastatura,Elektronika,1,8990.00
+61,2,2026-11-01 15:19,delivered,Dres Crvena zvezda,Sport,1,8490.00
+62,8,2026-11-04 18:43,delivered,Kopačke Nike,Sport,2,12990.00
+62,8,2026-11-04 18:43,delivered,Štitnici za noge,Sport,1,1290.00
+62,8,2026-11-04 18:43,delivered,Python za analizu podataka,Knjige,1,3890.00
+63,4,2026-11-09 20:32,delivered,"Monitor Dell 27""",Elektronika,1,32990.00
+63,4,2026-11-09 20:32,delivered,Fudbalska lopta,Sport,1,3490.00
+64,9,2026-11-10 01:08,delivered,Štitnici za noge,Sport,1,1290.00
+65,11,2026-11-19 17:15,delivered,Dres Crvena zvezda,Sport,2,8490.00
+65,11,2026-11-19 17:15,delivered,Python za analizu podataka,Knjige,2,3890.00
+66,1,2026-11-21 12:51,shipped,Laptop Lenovo IdeaPad 5,Elektronika,1,89990.00
+66,1,2026-11-21 12:51,shipped,SQL za početnike,Knjige,2,2190.00
+67,3,2026-11-23 16:24,shipped,Mehanička tastatura,Elektronika,2,8990.00
+67,3,2026-11-23 16:24,shipped,Na Drini ćuprija,Knjige,2,990.00
+68,1,2026-11-25 20:52,shipped,Fudbalska lopta,Sport,1,3490.00
+68,1,2026-11-25 20:52,shipped,Štitnici za noge,Sport,1,1290.00
+69,4,2026-11-27 12:51,pending,Bežične slušalice,Elektronika,1,7490.00
+69,4,2026-11-27 12:51,pending,Na Drini ćuprija,Knjige,2,990.00
+69,4,2026-11-27 12:51,pending,Aparat za kafu,Kuća,2,14990.00
+70,3,2026-11-29 06:22,pending,Fudbalska lopta,Sport,1,3490.00
+71,16,2026-11-29 22:02,pending,Laptop Lenovo IdeaPad 5,Elektronika,1,89990.00
+71,16,2026-11-29 22:02,pending,Bežične slušalice,Elektronika,3,7490.00
+72,14,2026-11-30 12:23,pending,Dres Crvena zvezda,Sport,1,8490.00
+73,5,2026-12-01 10:15,delivered,Fudbalska lopta,Sport,dva,3490.00
+74,8,2026-12-02 18:40,delivered,Stona lampa,Kuća,1,
