@@ -1,0 +1,141 @@
+order_id,order_date,status,customer,city,product,category,quantity,unit_price
+1,2026-01-05 16:06,delivered,Miloš Marković,Niš,Gejmerski miš,Elektronika,3,3290.00
+1,2026-01-05 16:06,delivered,Miloš Marković,Niš,Fudbalska lopta,Sport,2,3490.00
+2,2026-01-20 03:25,delivered,Miloš Marković,Niš,Gejmerski miš,Elektronika,1,3290.00
+3,2026-01-20 18:42,delivered,Aleksandar Živković,Beograd,Gejmerski miš,Elektronika,1,3290.00
+3,2026-01-20 18:42,delivered,Aleksandar Živković,Beograd,Kopačke Nike,Sport,1,12990.00
+4,2026-01-22 01:47,delivered,Aleksandar Živković,Beograd,Bežične slušalice,Elektronika,1,7490.00
+5,2026-01-23 20:52,delivered,Marko Petrović,Niš,Dres Crvena zvezda,Sport,2,8490.00
+6,2026-02-01 02:46,delivered,Milica Nikolić,Beograd,Laptop Lenovo IdeaPad 5,Elektronika,1,89990.00
+6,2026-02-01 02:46,delivered,Milica Nikolić,Beograd,Gejmerski miš,Elektronika,1,3290.00
+6,2026-02-01 02:46,delivered,Milica Nikolić,Beograd,Python za analizu podataka,Knjige,2,3890.00
+901,2026-02-03 10:00,delivered,Marko Petrović,Niš,Fudbalska lopta,Sport,,3490.00
+7,2026-02-05 11:05,delivered,Ana Stojanović,Niš,Gejmerski miš,Elektronika,2,3290.00
+7,2026-02-05 11:05,delivered,Ana Stojanović,Niš,Mehanička tastatura,Elektronika,2,8990.00
+7,2026-02-05 11:05,delivered,Ana Stojanović,Niš,Štitnici za noge,Sport,1,1290.00
+8,2026-02-06 00:57,delivered,Miloš Marković,Niš,Bežične slušalice,Elektronika,2,7490.00
+8,2026-02-06 00:57,delivered,Miloš Marković,Niš,Štitnici za noge,Sport,1,1290.00
+9,2026-02-27 16:38,delivered,Aleksandar Živković,Beograd,"Monitor Dell 27""",Elektronika,1,32990.00
+9,2026-02-27 16:38,delivered,Aleksandar Živković,Beograd,Bežične slušalice,Elektronika,1,7490.00
+10,2026-03-10 13:37,delivered,Miloš Marković,Niš,Bežične slušalice,Elektronika,1,7490.00
+10,2026-03-10 13:37,delivered,Miloš Marković,Niš,Mehanička tastatura,Elektronika,1,8990.00
+10,2026-03-10 13:37,delivered,Miloš Marković,Niš,Štitnici za noge,Sport,3,1290.00
+11,2026-03-16 11:48,delivered,Miloš Marković,Niš,Gejmerski miš,Elektronika,1,3290.00
+12,2026-03-16 19:44,delivered,Stefan Đorđević,Kragujevac,"Monitor Dell 27""",Elektronika,1,32990.00
+12,2026-03-16 19:44,delivered,Stefan Đorđević,Kragujevac,Gejmerski miš,Elektronika,1,3290.00
+12,2026-03-16 19:44,delivered,Stefan Đorđević,Kragujevac,Na Drini ćuprija,Knjige,1,990.00
+13,2026-03-23 07:31,delivered,Milica Nikolić,Beograd,Dres Crvena zvezda,Sport,3,8490.00
+14,2026-03-24 08:58,delivered,Ana Stojanović,Niš,Mehanička tastatura,Elektronika,2,8990.00
+14,2026-03-24 08:58,delivered,Ana Stojanović,Niš,Fudbalska lopta,Sport,1,3490.00
+14,2026-03-24 08:58,delivered,Ana Stojanović,Niš,Štitnici za noge,Sport,1,1290.00
+15,2026-03-25 11:42,delivered,Marko Petrović,Niš,Fudbalska lopta,Sport,2,3490.00
+15,2026-03-25 11:42,delivered,Marko Petrović,Niš,Dres Crvena zvezda,Sport,1,8490.00
+16,2026-03-31 18:45,delivered,Marko Petrović,Niš,Kopačke Nike,Sport,1,12990.00
+16,2026-03-31 18:45,delivered,Marko Petrović,Niš,Aparat za kafu,Kuća,1,14990.00
+17,2026-03-31 22:35,delivered,Katarina Ristić,Beograd,"Monitor Dell 27""",Elektronika,1,32990.00
+17,2026-03-31 22:35,delivered,Katarina Ristić,Beograd,Štitnici za noge,Sport,1,1290.00
+17,2026-03-31 22:35,delivered,Katarina Ristić,Beograd,Python za analizu podataka,Knjige,1,3890.00
+18,2026-04-01 00:00,delivered,Milica Nikolić,Beograd,SQL za početnike,Knjige,1,2190.00
+18,2026-04-01 00:00,delivered,Milica Nikolić,Beograd,Na Drini ćuprija,Knjige,1,990.00
+902,2026-04-18 12:30,delivered,Ana Stojanović,Niš,Stona lampa,Kuća,1,N/A
+19,2026-04-17 18:52,delivered,Ana Stojanović,Niš,Laptop Lenovo IdeaPad 5,Elektronika,1,89990.00
+19,2026-04-17 18:52,delivered,Ana Stojanović,Niš,Na Drini ćuprija,Knjige,1,990.00
+20,2026-04-20 05:10,delivered,Ana Stojanović,Niš,Aparat za kafu,Kuća,1,14990.00
+21,2026-04-21 19:39,delivered,Ana Stojanović,Niš,"Monitor Dell 27""",Elektronika,1,32990.00
+22,2026-04-27 06:42,delivered,Teodora Popović,Novi Sad,Dres Crvena zvezda,Sport,1,8490.00
+22,2026-04-27 06:42,delivered,Teodora Popović,Novi Sad,Aparat za kafu,Kuća,1,14990.00
+23,2026-04-27 15:45,delivered,Marko Petrović,Niš,Fudbalska lopta,Sport,1,3490.00
+24,2026-04-30 08:17,cancelled,Jelena Jovanović,Beograd,Gejmerski miš,Elektronika,1,3290.00
+24,2026-04-30 08:17,cancelled,Jelena Jovanović,Beograd,Štitnici za noge,Sport,2,1290.00
+24,2026-04-30 08:17,cancelled,Jelena Jovanović,Beograd,SQL za početnike,Knjige,1,2190.00
+25,2026-05-06 07:11,delivered,Marija Stanković,Subotica,SQL za početnike,Knjige,1,2190.00
+25,2026-05-06 07:11,delivered,Marija Stanković,Subotica,Na Drini ćuprija,Knjige,1,990.00
+26,2026-05-12 18:30,delivered,Katarina Ristić,Beograd,Fudbalska lopta,Sport,1,3490.00
+26,2026-05-12 18:30,delivered,Katarina Ristić,Beograd,Na Drini ćuprija,Knjige,2,990.00
+27,2026-05-19 02:53,delivered,Filip Kostić,Niš,Gejmerski miš,Elektronika,1,3290.00
+28,2026-05-22 19:24,delivered,Katarina Ristić,Beograd,Mehanička tastatura,Elektronika,2,8990.00
+28,2026-05-22 19:24,delivered,Katarina Ristić,Beograd,Kopačke Nike,Sport,1,12990.00
+28,2026-05-22 19:24,delivered,Katarina Ristić,Beograd,Python za analizu podataka,Knjige,2,3890.00
+29,2026-05-26 16:02,cancelled,Filip Kostić,Niš,"Monitor Dell 27""",Elektronika,1,32990.00
+29,2026-05-26 16:02,cancelled,Filip Kostić,Niš,Gejmerski miš,Elektronika,1,3290.00
+30,2026-05-28 07:32,delivered,Stefan Đorđević,Kragujevac,Bežične slušalice,Elektronika,2,7490.00
+30,2026-05-28 07:32,delivered,Stefan Đorđević,Kragujevac,SQL za početnike,Knjige,2,2190.00
+31,2026-06-02 03:43,delivered,Luka Pavlović,,SQL za početnike,Knjige,1,2190.00
+32,2026-06-05 16:02,delivered,Filip Kostić,Niš,Python za analizu podataka,Knjige,1,3890.00
+33,2026-06-06 20:54,delivered,Marija Stanković,Subotica,Fudbalska lopta,Sport,2,3490.00
+33,2026-06-06 20:54,delivered,Marija Stanković,Subotica,Python za analizu podataka,Knjige,2,3890.00
+34,2026-06-20 13:01,delivered,Teodora Popović,Novi Sad,Bežične slušalice,Elektronika,1,7490.00
+903,2026-06-10 09:15,delivered,Filip Kostić,Niš,Gejmerski miš,Elektronika,dva,3290.00
+35,2026-06-24 19:29,delivered,Sara Todorović,Kragujevac,Laptop Lenovo IdeaPad 5,Elektronika,1,89990.00
+35,2026-06-24 19:29,delivered,Sara Todorović,Kragujevac,Fudbalska lopta,Sport,3,3490.00
+36,2026-07-06 13:16,delivered,Filip Kostić,Niš,"Monitor Dell 27""",Elektronika,1,32990.00
+36,2026-07-06 13:16,delivered,Filip Kostić,Niš,Fudbalska lopta,Sport,1,3490.00
+37,2026-07-21 18:56,delivered,Miloš Marković,Niš,Dres Crvena zvezda,Sport,1,8490.00
+38,2026-07-22 22:35,delivered,Milica Nikolić,Beograd,Bežične slušalice,Elektronika,1,7490.00
+38,2026-07-22 22:35,delivered,Milica Nikolić,Beograd,Na Drini ćuprija,Knjige,2,990.00
+39,2026-07-25 19:58,delivered,Miloš Marković,Niš,"Monitor Dell 27""",Elektronika,1,32990.00
+39,2026-07-25 19:58,delivered,Miloš Marković,Niš,Mehanička tastatura,Elektronika,1,8990.00
+40,2026-08-15 00:00,delivered,Miloš Marković,Niš,Python za analizu podataka,Knjige,2,3890.00
+40,2026-08-15 00:00,delivered,Miloš Marković,Niš,Aparat za kafu,Kuća,3,14990.00
+41,2026-08-19 07:02,delivered,Aleksandar Živković,Beograd,Bežične slušalice,Elektronika,1,7490.00
+42,2026-08-19 07:10,delivered,Nikola Ilić,Novi Sad,Mehanička tastatura,Elektronika,2,8990.00
+42,2026-08-19 07:10,delivered,Nikola Ilić,Novi Sad,SQL za početnike,Knjige,1,2190.00
+43,2026-08-22 19:04,delivered,Milica Nikolić,Beograd,Bežične slušalice,Elektronika,3,7490.00
+43,2026-08-22 19:04,delivered,Milica Nikolić,Beograd,Mehanička tastatura,Elektronika,2,8990.00
+43,2026-08-22 19:04,delivered,Milica Nikolić,Beograd,Fudbalska lopta,Sport,2,3490.00
+44,2026-08-30 10:32,delivered,Marija Stanković,Subotica,Fudbalska lopta,Sport,2,3490.00
+44,2026-08-30 10:32,delivered,Marija Stanković,Subotica,Na Drini ćuprija,Knjige,2,990.00
+45,2026-09-01 10:07,cancelled,Sara Todorović,Kragujevac,Laptop Lenovo IdeaPad 5,Elektronika,1,89990.00
+45,2026-09-01 10:07,cancelled,Sara Todorović,Kragujevac,Dres Crvena zvezda,Sport,1,8490.00
+45,2026-09-01 10:07,cancelled,Sara Todorović,Kragujevac,Štitnici za noge,Sport,1,1290.00
+46,2026-09-10 02:16,delivered,Ana Stojanović,Niš,Bežične slušalice,Elektronika,2,7490.00
+47,2026-09-14 09:32,delivered,Milica Nikolić,Beograd,SQL za početnike,Knjige,1,2190.00
+47,2026-09-14 09:32,delivered,Milica Nikolić,Beograd,Python za analizu podataka,Knjige,1,3890.00
+48,2026-09-21 20:30,delivered,Filip Kostić,Niš,Gejmerski miš,Elektronika,1,3290.00
+904,2026-09-15 17:20,delivered,Nikola Ilić,Novi Sad,Kopačke Nike,Sport,1,"12.990,00"
+48,2026-09-21 20:30,delivered,Filip Kostić,Niš,Dres Crvena zvezda,Sport,1,8490.00
+49,2026-09-23 02:22,delivered,Nikola Ilić,Novi Sad,Python za analizu podataka,Knjige,1,3890.00
+50,2026-09-23 06:41,cancelled,Aleksandar Živković,Beograd,Mehanička tastatura,Elektronika,1,8990.00
+51,2026-09-30 20:08,delivered,Marko Petrović,Niš,Kopačke Nike,Sport,1,12990.00
+51,2026-09-30 20:08,delivered,Marko Petrović,Niš,Dres Crvena zvezda,Sport,1,8490.00
+52,2026-10-02 12:43,delivered,Miloš Marković,Niš,Bežične slušalice,Elektronika,3,7490.00
+52,2026-10-02 12:43,delivered,Miloš Marković,Niš,Fudbalska lopta,Sport,2,3490.00
+52,2026-10-02 12:43,delivered,Miloš Marković,Niš,Na Drini ćuprija,Knjige,2,990.00
+53,2026-10-05 11:27,delivered,Milica Nikolić,Beograd,Štitnici za noge,Sport,1,1290.00
+54,2026-10-09 07:56,delivered,Nikola Ilić,Novi Sad,Mehanička tastatura,Elektronika,2,8990.00
+54,2026-10-09 07:56,delivered,Nikola Ilić,Novi Sad,Dres Crvena zvezda,Sport,2,8490.00
+55,2026-10-15 09:52,cancelled,Sara Todorović,Kragujevac,Gejmerski miš,Elektronika,1,3290.00
+55,2026-10-15 09:52,cancelled,Sara Todorović,Kragujevac,Mehanička tastatura,Elektronika,2,8990.00
+56,2026-10-22 19:21,delivered,Jovana Lazić,Subotica,Fudbalska lopta,Sport,1,3490.00
+56,2026-10-22 19:21,delivered,Jovana Lazić,Subotica,Dres Crvena zvezda,Sport,1,8490.00
+56,2026-10-22 19:21,delivered,Jovana Lazić,Subotica,SQL za početnike,Knjige,1,2190.00
+56,2026-10-22 19:21,delivered,Jovana Lazić,Subotica,Python za analizu podataka,Knjige,2,3890.00
+57,2026-10-23 15:01,delivered,Milica Nikolić,Beograd,Bežične slušalice,Elektronika,1,7490.00
+57,2026-10-23 15:01,delivered,Milica Nikolić,Beograd,Mehanička tastatura,Elektronika,2,8990.00
+58,2026-10-24 10:42,delivered,Milica Nikolić,Beograd,Dres Crvena zvezda,Sport,1,8490.00
+59,2026-10-26 09:18,delivered,Sara Todorović,Kragujevac,Bežične slušalice,Elektronika,2,7490.00
+60,2026-11-01 05:36,delivered,Ana Stojanović,Niš,Dres Crvena zvezda,Sport,2,8490.00
+61,2026-11-01 15:19,delivered,Jelena Jovanović,Beograd,Mehanička tastatura,Elektronika,1,8990.00
+61,2026-11-01 15:19,delivered,Jelena Jovanović,Beograd,Dres Crvena zvezda,Sport,1,8490.00
+62,2026-11-04 18:43,delivered,Marija Stanković,Subotica,Kopačke Nike,Sport,2,12990.00
+62,2026-11-04 18:43,delivered,Marija Stanković,Subotica,Štitnici za noge,Sport,1,1290.00
+62,2026-11-04 18:43,delivered,Marija Stanković,Subotica,Python za analizu podataka,Knjige,1,3890.00
+63,2026-11-09 20:32,delivered,Ana Stojanović,Niš,"Monitor Dell 27""",Elektronika,1,32990.00
+63,2026-11-09 20:32,delivered,Ana Stojanović,Niš,Fudbalska lopta,Sport,1,3490.00
+64,2026-11-10 01:08,delivered,Miloš Marković,Niš,Štitnici za noge,Sport,1,1290.00
+905,2026-11-12 20:45,delivered,Jovana Lazić,Subotica,Usisivač robot,Kuća,1,
+65,2026-11-19 17:15,delivered,Aleksandar Živković,Beograd,Dres Crvena zvezda,Sport,2,8490.00
+65,2026-11-19 17:15,delivered,Aleksandar Živković,Beograd,Python za analizu podataka,Knjige,2,3890.00
+66,2026-11-21 12:51,shipped,Marko Petrović,Niš,Laptop Lenovo IdeaPad 5,Elektronika,1,89990.00
+66,2026-11-21 12:51,shipped,Marko Petrović,Niš,SQL za početnike,Knjige,2,2190.00
+67,2026-11-23 16:24,shipped,Nikola Ilić,Novi Sad,Mehanička tastatura,Elektronika,2,8990.00
+67,2026-11-23 16:24,shipped,Nikola Ilić,Novi Sad,Na Drini ćuprija,Knjige,2,990.00
+68,2026-11-25 20:52,shipped,Marko Petrović,Niš,Fudbalska lopta,Sport,1,3490.00
+68,2026-11-25 20:52,shipped,Marko Petrović,Niš,Štitnici za noge,Sport,1,1290.00
+69,2026-11-27 12:51,pending,Ana Stojanović,Niš,Bežične slušalice,Elektronika,1,7490.00
+69,2026-11-27 12:51,pending,Ana Stojanović,Niš,Na Drini ćuprija,Knjige,2,990.00
+69,2026-11-27 12:51,pending,Ana Stojanović,Niš,Aparat za kafu,Kuća,2,14990.00
+70,2026-11-29 06:22,pending,Nikola Ilić,Novi Sad,Fudbalska lopta,Sport,1,3490.00
+71,2026-11-29 22:02,pending,Jovana Lazić,Subotica,Laptop Lenovo IdeaPad 5,Elektronika,1,89990.00
+71,2026-11-29 22:02,pending,Jovana Lazić,Subotica,Bežične slušalice,Elektronika,3,7490.00
+72,2026-11-30 12:23,pending,Katarina Ristić,Beograd,Dres Crvena zvezda,Sport,1,8490.00

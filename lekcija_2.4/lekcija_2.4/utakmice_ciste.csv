@@ -1,0 +1,54 @@
+kolo,datum,domacin,gost,golovi_domacin,golovi_gost,posecenost,sudija,izmenjeno
+1,2025-08-02,Crvena zvezda,OFK Beograd,2,1,8670,Petar Ilić,2025-08-02 21:50:00
+1,2025-08-02,Vojvodina,TSC,1,2,3930,Petar Ilić,2025-08-02 21:10:00
+1,2025-08-03,Novi Pazar,Partizan,3,2,7850,Ivan Tasić,2025-08-04 11:23:00
+1,2025-08-03,Čukarički,Radnički Niš,4,0,950,Petar Ilić,2025-08-04 11:50:00
+2,2025-08-09,Novi Pazar,Crvena zvezda,2,2,,Petar Ilić,2025-08-09 21:19:00
+2,2025-08-09,Čukarički,Partizan,2,3,1020,Nepoznat,2025-08-09 21:49:00
+2,2025-08-10,OFK Beograd,TSC,0,1,2550,Nenad Jović,2025-08-10 21:18:00
+2,2025-08-10,Vojvodina,Radnički Niš,1,1,3220,Marko Savić,2025-08-10 21:26:00
+3,2025-08-16,Crvena zvezda,TSC,3,1,11440,Nenad Jović,2025-08-16 21:29:00
+3,2025-08-16,OFK Beograd,Radnički Niš,1,0,1670,Nepoznat,2025-08-16 21:22:00
+3,2025-08-17,Vojvodina,Partizan,0,1,6660,Ivan Tasić,2025-08-17 21:28:00
+3,2025-08-17,Čukarički,Novi Pazar,2,0,1950,Ivan Tasić,2025-08-17 21:16:00
+4,2025-08-23,Vojvodina,Novi Pazar,1,4,4570,Marko Savić,2025-08-23 21:18:00
+4,2025-08-23,Čukarički,Crvena zvezda,2,3,1740,Nepoznat,2025-08-23 21:17:00
+4,2025-08-24,OFK Beograd,Partizan,1,0,2480,Marko Savić,2025-08-24 21:27:00
+4,2025-08-24,TSC,Radnički Niš,2,2,3170,Marko Savić,2025-08-24 21:06:00
+5,2025-08-30,Crvena zvezda,Radnički Niš,3,1,13180,Nepoznat,2025-08-30 21:42:00
+5,2025-08-30,TSC,Partizan,1,2,2680,Nenad Jović,2025-08-30 21:51:00
+5,2025-08-31,OFK Beograd,Novi Pazar,2,3,,Ivan Tasić,2025-08-31 21:43:00
+5,2025-08-31,Vojvodina,Čukarički,1,1,,Marko Savić,2025-08-31 21:33:00
+6,2025-09-06,Vojvodina,Crvena zvezda,1,1,4030,Ivan Tasić,2025-09-06 21:55:00
+6,2025-09-07,Radnički Niš,Partizan,2,3,5310,Dušan Perić,2025-09-07 21:45:00
+6,2025-09-07,TSC,Novi Pazar,1,4,,Ivan Tasić,2025-09-07 21:37:00
+7,2025-09-13,Crvena zvezda,Partizan,2,3,10160,Ivan Tasić,2025-09-13 21:47:00
+7,2025-09-13,Radnički Niš,Novi Pazar,2,1,4750,Dušan Perić,2025-09-13 21:34:00
+7,2025-09-14,OFK Beograd,Vojvodina,0,0,2050,Ivan Tasić,2025-09-14 21:50:00
+7,2025-09-14,TSC,Čukarički,1,4,1440,Petar Ilić,2025-09-14 21:15:00
+8,2025-09-20,OFK Beograd,Crvena zvezda,1,1,1710,Petar Ilić,2025-09-20 21:16:00
+8,2025-09-20,TSC,Vojvodina,0,0,2000,Marko Savić,2025-09-20 21:05:00
+8,2025-09-21,Partizan,Novi Pazar,2,1,8220,Marko Savić,2025-09-21 21:31:00
+8,2025-09-21,Radnički Niš,Čukarički,0,4,4680,Nenad Jović,2025-09-21 21:32:00
+9,2025-09-27,Crvena zvezda,Novi Pazar,1,1,13900,Nenad Jović,2025-09-27 21:52:00
+9,2025-09-27,Partizan,Čukarički,1,0,11880,Ivan Tasić,2025-09-27 21:23:00
+9,2025-09-28,Radnički Niš,Vojvodina,3,2,5270,Dušan Perić,2025-09-28 21:54:00
+10,2025-10-04,Radnički Niš,OFK Beograd,4,1,,Nenad Jović,2025-10-04 21:07:00
+10,2025-10-04,TSC,Crvena zvezda,3,1,1850,Ivan Tasić,2025-10-04 21:35:00
+10,2025-10-05,Novi Pazar,Čukarički,3,2,7710,Marko Savić,2025-10-05 21:18:00
+10,2025-10-05,Partizan,Vojvodina,1,3,6790,Petar Ilić,2025-10-05 21:20:00
+11,2025-10-11,Novi Pazar,Vojvodina,0,2,5250,Ivan Tasić,2025-10-11 21:29:00
+11,2025-10-12,Partizan,OFK Beograd,3,3,8190,Petar Ilić,2025-10-12 21:38:00
+11,2025-10-12,Radnički Niš,TSC,1,1,3830,Marko Savić,2025-10-12 21:55:00
+12,2025-10-18,Partizan,TSC,1,1,9410,Dušan Perić,2025-10-18 21:26:00
+12,2025-10-18,Radnički Niš,Crvena zvezda,2,4,5530,Ivan Tasić,2025-10-18 21:15:00
+12,2025-10-19,Novi Pazar,OFK Beograd,3,0,4100,Ivan Tasić,2025-10-19 21:07:00
+12,2025-10-19,Čukarički,Vojvodina,0,1,1000,Petar Ilić,2025-10-19 21:42:00
+13,2025-10-25,Crvena zvezda,Vojvodina,4,2,9840,Marko Savić,2025-10-25 21:34:00
+13,2025-10-25,Čukarički,OFK Beograd,1,4,1170,Ivan Tasić,2025-10-25 21:16:00
+13,2025-10-26,Novi Pazar,TSC,1,0,7040,Marko Savić,2025-10-26 21:46:00
+13,2025-10-26,Partizan,Radnički Niš,2,1,,Ivan Tasić,2025-10-26 21:50:00
+14,2025-11-01,Novi Pazar,Radnički Niš,3,3,7130,Nepoznat,2025-11-01 21:22:00
+14,2025-11-01,Partizan,Crvena zvezda,3,2,12560,Marko Savić,2025-11-01 21:50:00
+14,2025-11-02,Vojvodina,OFK Beograd,2,1,6490,Dušan Perić,2025-11-02 21:36:00
+14,2025-11-02,Čukarički,TSC,2,0,1820,Marko Savić,2025-11-02 21:55:00

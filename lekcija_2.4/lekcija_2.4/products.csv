@@ -1,0 +1,16 @@
+product_id,name,category,price
+1,Laptop Lenovo IdeaPad 5,Elektronika,89990
+2,"Monitor Dell 27""",Elektronika,32990
+3,Bežične slušalice,Elektronika,7490
+4,Gejmerski miš,Elektronika,3290
+5,Mehanička tastatura,Elektronika,8990
+6,Fudbalska lopta,Sport,3490
+7,Kopačke Nike,Sport,12990
+8,Dres Crvena zvezda,Sport,8490
+9,Štitnici za noge,Sport,1290
+10,SQL za početnike,Knjige,2190
+11,Python za analizu podataka,Knjige,3890
+12,Na Drini ćuprija,Knjige,990
+13,Aparat za kafu,Kuća,14990
+14,Usisivač robot,Kuća,34990
+15,Stona lampa,Kuća,2490
